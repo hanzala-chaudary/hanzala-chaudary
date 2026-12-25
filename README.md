@@ -1,6 +1,6 @@
 # Hanzala Chaudary
 
-**Chemical Engineering undergraduate · Applied machine learning · Scientific computing · STEM education**
+**Chemical Engineering undergraduate · Applied machine learning · Scientific computing · Academy Teacher (Mathematics and Computer Science, Grades 9–11)**
 
 I'm a final-year Chemical Engineering student at the University of Engineering and Technology (UET), Lahore, Pakistan, expecting to graduate in July 2027. I'm interested in using computation to solve engineering problems and making technical concepts accessible through practical demonstrations.
 
@@ -35,7 +35,7 @@ I'm a final-year Chemical Engineering student at the University of Engineering a
 ## Experience and learning
 
 - Completed a six-week manufacturing internship at Packages Converters Limited, gaining exposure to production, lamination and extrusion operations.
-- Teach mathematics, computer science and physics at the secondary-school level.
+- Academy Teacher — Mathematics and Computer Science, Grades 9–11 (November 2026–present).
 - Currently studying Harvard's CS50 Introduction to Programming with Python (CS50P).
 
 ## Collaboration
